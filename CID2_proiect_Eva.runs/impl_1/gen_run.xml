@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7s50csga324-1" LaunchTime="1767810649">
+  <File Type="REPORTS-TCL" Name="BASIC_COMPUTER_reports.tcl"/>
+  <File Type="ROUTE-PWR-SUM" Name="DUT_power_summary_routed.pb"/>
+  <File Type="BITSTR-MMI" Name="BASIC_COMPUTER.mmi"/>
+  <File Type="OPT-DRC" Name="DUT_drc_opted.rpt"/>
+  <File Type="BG-DRC" Name="BASIC_COMPUTER.drc"/>
+  <File Type="ROUTE-STATUS-PB" Name="DUT_route_status.pb"/>
+  <File Type="BG-BGN" Name="BASIC_COMPUTER.bgn"/>
+  <File Type="PLACE-UTIL" Name="DUT_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="DUT_utilization_placed.pb"/>
+  <File Type="PLACE-IO" Name="DUT_io_placed.rpt"/>
+  <File Type="BG-BIN" Name="BASIC_COMPUTER.bin"/>
+  <File Type="PLACE-CTRL" Name="DUT_control_sets_placed.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="DUT_power_routed.rpx"/>
+  <File Type="BITSTR-MSK" Name="BASIC_COMPUTER.msk"/>
+  <File Type="BITSTR-RBT" Name="BASIC_COMPUTER.rbt"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="DUT_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-RPX" Name="DUT_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="DUT_route_status.rpt"/>
+  <File Type="PA-TCL" Name="BASIC_COMPUTER.tcl"/>
+  <File Type="ROUTE-PWR" Name="DUT_power_routed.rpt"/>
+  <File Type="ROUTE-DRC" Name="DUT_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="DUT_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="DUT_drc_routed.pb"/>
+  <File Type="BITSTR-SYSDEF" Name="BASIC_COMPUTER.sysdef"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="DUT_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="DUT_methodology_drc_routed.rpx"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="BASIC_COMPUTER.ltx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="DUT_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-SIMILARITY" Name="DUT_incremental_reuse_routed.rpt"/>
+  <File Type="RDI-RDI" Name="BASIC_COMPUTER.vdi"/>
+  <File Type="ROUTE-CLK" Name="DUT_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="DUT_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="DUT_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="DUT_bus_skew_routed.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="DUT_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="DUT_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="DUT_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="DUT_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="DUT_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BG-BIT" Name="BASIC_COMPUTER.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="DUT_bus_skew_postroute_physopted.pb"/>
+  <File Type="BITSTR-NKY" Name="BASIC_COMPUTER.nky"/>
+  <File Type="BITSTR-BMM" Name="BASIC_COMPUTER_bd.bmm"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="OPT-HWDEF" Name="BASIC_COMPUTER.hwdef"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="BASIC_COMPUTER_incremental_reuse_pre_placed.rpt"/>
+  <File Type="ROUTE-DCP" Name="BASIC_COMPUTER_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="BASIC_COMPUTER_routed_error.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="BASIC_COMPUTER_routed_bb.dcp"/>
+  <File Type="ROUTE-TIMING-PB" Name="BASIC_COMPUTER_timing_summary_routed.pb"/>
+  <File Type="OPT-DCP" Name="BASIC_COMPUTER_opt.dcp"/>
+  <File Type="PLACE-DCP" Name="BASIC_COMPUTER_placed.dcp"/>
+  <File Type="PWROPT-DCP" Name="BASIC_COMPUTER_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="BASIC_COMPUTER_postplace_pwropt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="BASIC_COMPUTER_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="BASIC_COMPUTER_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="BASIC_COMPUTER_postroute_physopt_bb.dcp"/>
+  <File Type="PDI-FILE" Name="BASIC_COMPUTER.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="BASIC_COMPUTER_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="BASIC_COMPUTER_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="BASIC_COMPUTER.rcfi"/>
+  <File Type="CFI_FILE" Name="BASIC_COMPUTER.cfi"/>
+  <File Type="RNPI_FILE" Name="BASIC_COMPUTER.rnpi"/>
+  <File Type="NPI_FILE" Name="BASIC_COMPUTER.npi"/>
+  <File Type="RBD_FILE" Name="BASIC_COMPUTER.rbd"/>
+  <File Type="ROUTE-RQS" Name="BASIC_COMPUTER_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="BASIC_COMPUTER_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="MMI-FILE" Name="BASIC_COMPUTER.mmi"/>
+  <File Type="BIF-FILE" Name="BASIC_COMPUTER.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="BASIC_COMPUTER_boot.bif"/>
+  <File Type="PL-BIF-FILE" Name="BASIC_COMPUTER_pld.bif"/>
+  <File Type="LTX-FILE" Name="BASIC_COMPUTER.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="BASIC_COMPUTER_boot.ltx"/>
+  <File Type="PL-LTX-FILE" Name="BASIC_COMPUTER_pld.ltx"/>
+  <File Type="RCDO-FILE" Name="BASIC_COMPUTER.rcdo"/>
+  <File Type="MARKER-RCDO-FILE" Name="BASIC_COMPUTER_markers.rcdo"/>
+  <File Type="PL-RCDO-FILE" Name="BASIC_COMPUTER_pld.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="BASIC_COMPUTER_markers.rnpi"/>
+  <File Type="BOOT_RNPI_FILE" Name="BASIC_COMPUTER_boot.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="BASIC_COMPUTER_pld.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="BASIC_COMPUTER_boot_markers.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="BASIC_COMPUTER_pld_markers.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="BASIC_COMPUTER_pld_mask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="BASIC_COMPUTER_pld_shutdown.rnpi"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="BASIC_COMPUTER_pld_unmask.rnpi"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="BASIC_COMPUTER_pld_clear.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="BASIC_COMPUTER_pld_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="BASIC_COMPUTER_pld_mask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="BASIC_COMPUTER_pld_unmask_markers.rcdo"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="BASIC_COMPUTER_pld_unmask.rcdo"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="BASIC_COMPUTER.nts"/>
+  <File Type="NOC_SOLUTION_FILE" Name="BASIC_COMPUTER.ncr"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/APB_SLAVE.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/MEAN_APB.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/MEAN_CORE.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/ALU.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/APB_MASTER.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/CONTROL_BLOCK.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/DATA_MEM.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/DATA_MEM_APB.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/INSTR_MEM.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/MUX.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/PC.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/PROCESSOR.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/PROCESSOR_APB.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/RALU.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/REGISTER_FILE.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/REG_0FLAG.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/BASIC_COMPUTER.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="BASIC_COMPUTER"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+    <Step Id="write_device_image"/>
+  </Strategy>
+</GenRun>

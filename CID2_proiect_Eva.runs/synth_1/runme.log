@@ -1,0 +1,370 @@
+
+*** Running vivado
+    with args -log BASIC_COMPUTER.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source BASIC_COMPUTER.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Jan  7 20:30:52 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source BASIC_COMPUTER.tcl -notrace
+Command: synth_design -top BASIC_COMPUTER -part xc7s50csga324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 9504
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 1072.848 ; gain = 533.680
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'addr_write', assumed default net type 'wire' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:26]
+INFO: [Synth 8-11241] undeclared symbol 'procesor0_X_data_mem_w_en', assumed default net type 'wire' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/PROCESSOR_APB.sv:69]
+INFO: [Synth 8-11241] undeclared symbol 'pready', assumed default net type 'wire' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/BASIC_COMPUTER.sv:29]
+INFO: [Synth 8-6157] synthesizing module 'BASIC_COMPUTER' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/BASIC_COMPUTER.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'PROCESSOR_APB' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/PROCESSOR_APB.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'APB_MASTER' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/APB_MASTER.sv:4]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/APB_MASTER.sv:43]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/APB_MASTER.sv:66]
+INFO: [Synth 8-6155] done synthesizing module 'APB_MASTER' (0#1) [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/APB_MASTER.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'PROCESSOR' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/PROCESSOR.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'RALU' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/RALU.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'REGISTER_FILE' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/REGISTER_FILE.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'REGISTER_FILE' (0#1) [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/REGISTER_FILE.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'MUX' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/MUX.sv:3]
+INFO: [Synth 8-226] default block is never used [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/MUX.sv:25]
+INFO: [Synth 8-6155] done synthesizing module 'MUX' (0#1) [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/MUX.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'ALU' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:3]
+INFO: [Synth 8-226] default block is never used [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:15]
+INFO: [Synth 8-6155] done synthesizing module 'ALU' (0#1) [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'REG_0FLAG' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/REG_0FLAG.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'REG_0FLAG' (0#1) [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/REG_0FLAG.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'RALU' (0#1) [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/RALU.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'CONTROL_BLOCK' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/CONTROL_BLOCK.sv:3]
+INFO: [Synth 8-226] default block is never used [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/CONTROL_BLOCK.sv:12]
+INFO: [Synth 8-6155] done synthesizing module 'CONTROL_BLOCK' (0#1) [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/CONTROL_BLOCK.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'PC' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/PC.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'PC' (0#1) [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/PC.sv:3]
+WARNING: [Synth 8-689] width (16) of port connection 'jump_value' does not match port width (8) of module 'PC' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/PROCESSOR.sv:49]
+INFO: [Synth 8-6155] done synthesizing module 'PROCESSOR' (0#1) [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/PROCESSOR.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'PROCESSOR_APB' (0#1) [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/PROCESSOR_APB.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'DATA_MEM_APB' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'DATA_MEM' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'DATA_MEM' (0#1) [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM.sv:4]
+WARNING: [Synth 8-689] width (1) of port connection 'addr_write' does not match port width (16) of module 'DATA_MEM' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:26]
+INFO: [Synth 8-6155] done synthesizing module 'DATA_MEM_APB' (0#1) [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'INSTR_MEM' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/INSTR_MEM.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'INSTR_MEM' (0#1) [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/INSTR_MEM.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'BASIC_COMPUTER' (0#1) [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/BASIC_COMPUTER.sv:4]
+WARNING: [Synth 8-87] always_comb on 'data_mem_data_read_reg' did not result in combinational logic [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/APB_MASTER.sv:85]
+WARNING: [Synth 8-3848] Net preset in module/entity PROCESSOR_APB does not have driver. [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/PROCESSOR_APB.sv:19]
+WARNING: [Synth 8-3848] Net periferal_select in module/entity PROCESSOR_APB does not have driver. [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/PROCESSOR_APB.sv:20]
+WARNING: [Synth 8-3848] Net addr_write in module/entity DATA_MEM_APB does not have driver. [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:26]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 with 1st driver pin 'DATA_MEM_APB:/pwdata[10]' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 with 2nd driver pin 'GND' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 is connected to at least one constant driver which has been preserved, other driver is ignored [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 with 1st driver pin 'DATA_MEM_APB:/pwdata[11]' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 with 2nd driver pin 'GND' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 is connected to at least one constant driver which has been preserved, other driver is ignored [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 with 1st driver pin 'DATA_MEM_APB:/pwdata[12]' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 with 2nd driver pin 'GND' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 is connected to at least one constant driver which has been preserved, other driver is ignored [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 with 1st driver pin 'DATA_MEM_APB:/pwdata[13]' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 with 2nd driver pin 'GND' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 is connected to at least one constant driver which has been preserved, other driver is ignored [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 with 1st driver pin 'DATA_MEM_APB:/pwdata[14]' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 with 2nd driver pin 'GND' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 is connected to at least one constant driver which has been preserved, other driver is ignored [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 with 1st driver pin 'DATA_MEM_APB:/pwdata[15]' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 with 2nd driver pin 'GND' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv-23.9 is connected to at least one constant driver which has been preserved, other driver is ignored [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv:23]
+WARNING: [Synth 8-3848] Net mem_instr in module/entity INSTR_MEM does not have driver. [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/INSTR_MEM.sv:8]
+WARNING: [Synth 8-7129] Port data_read[31] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[30] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[29] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[28] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[27] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[26] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[25] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[24] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[23] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[22] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[21] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[20] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[19] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[18] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[17] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[16] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[15] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[14] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[13] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[12] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[11] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[10] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[9] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[8] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[7] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[6] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[5] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[4] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[3] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[2] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[1] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_read[0] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_read[7] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_read[6] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_read[5] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_read[4] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_read[3] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_read[2] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_read[1] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr_read[0] in module INSTR_MEM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port preset in module DATA_MEM_APB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_mem_addr_read[15] in module APB_MASTER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_mem_addr_read[14] in module APB_MASTER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_mem_addr_read[13] in module APB_MASTER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_mem_addr_read[12] in module APB_MASTER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_mem_addr_read[11] in module APB_MASTER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_mem_addr_read[10] in module APB_MASTER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_mem_addr_write[15] in module APB_MASTER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_mem_addr_write[14] in module APB_MASTER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_mem_addr_write[13] in module APB_MASTER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_mem_addr_write[12] in module APB_MASTER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_mem_addr_write[11] in module APB_MASTER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_mem_addr_write[10] in module APB_MASTER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port preset in module PROCESSOR_APB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port periferal_select in module PROCESSOR_APB is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:07 ; elapsed = 00:00:10 . Memory (MB): peak = 1199.672 ; gain = 660.504
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1199.672 ; gain = 660.504
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s50csga324-1
+INFO: [Device 21-403] Loading part xc7s50csga324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1199.672 ; gain = 660.504
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'APB_MASTER'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              001 |                               00
+                   SETUP |                              010 |                               01
+                  ACCESS |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'APB_MASTER'
+WARNING: [Synth 8-327] inferring latch for variable 'data_mem_data_read_reg' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/APB_MASTER.sv:85]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:11 . Memory (MB): peak = 1199.672 ; gain = 660.504
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   16 Bit       Adders := 1     
+	   3 Input   16 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 1     
++---XORs : 
+	   2 Input     16 Bit         XORs := 1     
++---Registers : 
+	                8 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input   16 Bit        Muxes := 1     
+	   2 Input   10 Bit        Muxes := 1     
+	   3 Input   10 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 2     
+	   3 Input    1 Bit        Muxes := 5     
+	  16 Input    1 Bit        Muxes := 4     
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 120 (col length:60)
+BRAMs: 150 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP PROCESSOR_APB0/procesor0/ralu0/alu0/result0, operation Mode is: A*B.
+DSP Report: operator PROCESSOR_APB0/procesor0/ralu0/alu0/result0 is absorbed into DSP PROCESSOR_APB0/procesor0/ralu0/alu0/result0.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/FSM_onehot_state_reg[2]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/FSM_onehot_state_reg[1]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/FSM_onehot_state_reg[0]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[15]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[14]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[13]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[12]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[11]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[10]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[9]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[8]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[7]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[6]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[5]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[4]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[3]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[2]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[1]) is unused and will be removed from module BASIC_COMPUTER.
+WARNING: [Synth 8-3332] Sequential element (PROCESSOR_APB0/apb_master0/data_mem_data_read_reg[0]) is unused and will be removed from module BASIC_COMPUTER.
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin out0[15] with 1st driver pin 'PROCESSOR_APB0/procesor0/ralu0/alu0/result_inferred/out0[15]' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin out0[15] with 2nd driver pin 'GND' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net out0[15] is connected to at least one constant driver which has been preserved, other driver is ignored [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin out0[14] with 1st driver pin 'PROCESSOR_APB0/procesor0/ralu0/alu0/result_inferred/out0[14]' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin out0[14] with 2nd driver pin 'GND' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net out0[14] is connected to at least one constant driver which has been preserved, other driver is ignored [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin out0[13] with 1st driver pin 'PROCESSOR_APB0/procesor0/ralu0/alu0/result_inferred/out0[13]' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin out0[13] with 2nd driver pin 'GND' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net out0[13] is connected to at least one constant driver which has been preserved, other driver is ignored [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin out0[12] with 1st driver pin 'PROCESSOR_APB0/procesor0/ralu0/alu0/result_inferred/out0[12]' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin out0[12] with 2nd driver pin 'GND' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net out0[12] is connected to at least one constant driver which has been preserved, other driver is ignored [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin out0[11] with 1st driver pin 'PROCESSOR_APB0/procesor0/ralu0/alu0/result_inferred/out0[11]' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin out0[11] with 2nd driver pin 'GND' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net out0[11] is connected to at least one constant driver which has been preserved, other driver is ignored [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin out0[10] with 1st driver pin 'PROCESSOR_APB0/procesor0/ralu0/alu0/result_inferred/out0[10]' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin out0[10] with 2nd driver pin 'GND' [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net out0[10] is connected to at least one constant driver which has been preserved, other driver is ignored [C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sources_1/new/ALU.sv:12]
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:37 . Memory (MB): peak = 1343.258 ; gain = 804.090
+---------------------------------------------------------------------------------
+ Sort Area is  PROCESSOR_APB0/procesor0/ralu0/alu0/result0_0 : 0 0 : 1946 1946 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|ALU         | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:37 . Memory (MB): peak = 1358.070 ; gain = 818.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:11 ; elapsed = 00:00:37 . Memory (MB): peak = 1358.070 ; gain = 818.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:15 ; elapsed = 00:00:41 . Memory (MB): peak = 1592.082 ; gain = 1052.914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:15 ; elapsed = 00:00:41 . Memory (MB): peak = 1592.082 ; gain = 1052.914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:15 ; elapsed = 00:00:41 . Memory (MB): peak = 1592.082 ; gain = 1052.914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:15 ; elapsed = 00:00:41 . Memory (MB): peak = 1592.082 ; gain = 1052.914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:15 ; elapsed = 00:00:41 . Memory (MB): peak = 1592.082 ; gain = 1052.914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:15 ; elapsed = 00:00:41 . Memory (MB): peak = 1592.082 ; gain = 1052.914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++-+-----+------+
+| |Cell |Count |
++-+-----+------+
++-+-----+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       |     0|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:15 ; elapsed = 00:00:41 . Memory (MB): peak = 1592.082 ; gain = 1052.914
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 36 critical warnings and 82 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:15 ; elapsed = 00:00:41 . Memory (MB): peak = 1592.082 ; gain = 1052.914
+Synthesis Optimization Complete : Time (s): cpu = 00:00:15 ; elapsed = 00:00:41 . Memory (MB): peak = 1592.082 ; gain = 1052.914
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1593.109 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1717.023 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 26edde7d
+INFO: [Common 17-83] Releasing license: Synthesis
+48 Infos, 82 Warnings, 36 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:50 . Memory (MB): peak = 1717.023 ; gain = 1181.840
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Eva/Desktop/CID2/CID2_proiect_Eva/CID2_proiect_Eva.runs/synth_1/BASIC_COMPUTER.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file BASIC_COMPUTER_utilization_synth.rpt -pb BASIC_COMPUTER_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Jan  7 20:31:50 2026...

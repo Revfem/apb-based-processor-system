@@ -1,0 +1,26 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "D:/Vivado/2025.2/Vivado/data/rsb/busdef" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/ALU.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/APB_MASTER.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/BASIC_COMPUTER.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/BTN_APB.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/CONTROL_BLOCK.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/DATA_MEM_APB.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/INSTR_MEM.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/MEAN_APB.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/MUX.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/PC.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/PROCESSOR.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/PROCESSOR_APB.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/PWM_APB.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/RALU.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/REGISTER_FILE.sv" \
+"../../../../CID2_proiect_Eva.srcs/sources_1/new/REG_0FLAG.sv" \
+"../../../../CID2_proiect_Eva.srcs/sim_1/new/test1.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,5 @@
+Time resolution is 1 ps
+=== MEAN Test ===
+Expected: 25
+MEAN result = 25
+$stop called at time : 495 ns : File "C:/Users/Eva/Desktop/CID2_PROIECT_GIT/CID2_proiect_Eva/CID2_proiect_Eva.srcs/sim_1/new/test1.sv" Line 74
