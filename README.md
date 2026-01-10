@@ -53,9 +53,5 @@ MEAN result (should be 25)
 
 ---
 
-## License
-
-Specify your license here (MIT, GPL, etc.)
-
 
 ```
